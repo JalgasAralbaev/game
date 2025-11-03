@@ -1,0 +1,35 @@
+@import "tailwindcss";
+
+body {
+    background: #0f172a;;
+    font-family: sans-serif;
+}
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+.active {
+    text-decoration: underline;
+}
+
+.pulse-dot {
+    width: 10px;
+    height: 10px;
+    background-color: #10b981;
+    border-radius: 50%;
+    animation: pulse 2s ease-in-out infinite;
+}
+.bg-event-title {
+    background-color: rgb(24, 24, 27);
+}
+@keyframes pulse {
+    0%, 100% {
+        opacity: 1;
+        transform: scale(1);
+    }
+    50% {
+        opacity: 0.1;
+        transform: scale(0.8);
+    }
+}
