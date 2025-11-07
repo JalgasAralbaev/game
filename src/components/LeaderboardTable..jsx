@@ -10,7 +10,7 @@ const LeaderboardTable = ({onRefresh, loading, players}) => {
                     Таблица лидеров
                 </p>
                 <button onClick={onRefresh} disabled={loading}
-                        className="px-4 py-2 cursor-pointer bg-emerald-700 text-slate-300 rounded-lg text-sm transition">
+                        className="px-4 py-2 cursor-pointer bg-emerald-700 text-slate-100 rounded-lg text-sm transition">
                     <svg className={`w-4 h-4 inline mr-2 ${loading ? 'animate-spin' : ''}`} fill="none"
                          stroke="currentColor" viewBox="0 0 24 24">
                         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2}
