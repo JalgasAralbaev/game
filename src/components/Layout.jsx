@@ -1,11 +1,11 @@
 import {Outlet} from 'react-router-dom'
-import {Header} from "../pages/Header.jsx";
+import {Header} from "./Header.jsx";
 
 const Layout = () => {
     return (
         <>
             <Header/>
-            <main>
+            <main className="py-4">
                 <Outlet/>
             </main>
             <footer>

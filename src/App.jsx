@@ -8,16 +8,15 @@ import {Leaderboard} from "./pages/Leaderboard.jsx";
 function App() {
 
     return (
-        <>
-            <Routes>
-                <Route path="/" element={<Layout/>}>
-                    <Route index element={<Statistics />}/>
-                    <Route path="tournaments" element={<Tournaments/>}/>
-                    <Route path="tournaments/:id" element={<Leaderboard/>}/>
-                    <Route path="mission" element={<Mission/>}/>
-                </Route>
-            </Routes>
-        </>
+
+        <Routes>
+            <Route path="/" element={<Layout/>}>
+                <Route index element={<Statistics/>}/>
+                <Route path="tournaments" element={<Tournaments/>}/>
+                <Route path="tournaments/:id" element={<Leaderboard/>}/>
+                <Route path="mission" element={<Mission/>}/>
+            </Route>
+        </Routes>
     )
 }
 

@@ -22,7 +22,7 @@ const LeaderboardSkeleton = () => {
             <table className="divide-y-2 divide-gray-700 w-full">
                 <thead className="ltr:text-left rtl:text-right">
                 <tr className="font-medium first:sticky first:left-0 text-slate-400 bg-gray-900">
-                    <th className="px-3 text-center py-2 whitespace-nowrap">Рейтинг</th>
+                    <th className="px-3 text-center py-2 whitespace-nowrap">Ранк</th>
                     <th className="px-3 py-2 whitespace-nowrap">Игрок</th>
                     <th className="px-3 text-center py-2 whitespace-nowrap">Матчи</th>
                     <th className="px-3 text-center py-2 whitespace-nowrap">Убийства</th>

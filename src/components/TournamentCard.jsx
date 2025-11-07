@@ -35,13 +35,12 @@ const TournamentCard = ({tournament}) => {
                 {
                     tournament.is_active ? (
                         <div
-                            className="inline-flex gap-2 items-center justify-center rounded-full px-2.5 py-0.5 bg-emerald-700 text-emerald-100">
-                            <span className="pulse-dot"></span>
-                            <p className="text-xs whitespace-nowrap">Активно</p>
+                            className="inline-flex items-center justify-center rounded-full px-2.5 py-0.5 bg-emerald-700 text-emerald-100">
+                            <p className="text-sm whitespace-nowrap">Активно</p>
                         </div>
                     ) : (
                         <div
-                            className="inline-flex items-center justify-center rounded-full bg-red-100 px-2.5 py-0.5 text-red-700 dark:bg-red-700 dark:text-red-100">
+                            className="inline-flex items-center justify-center rounded-full px-2.5 py-0.5 bg-red-700 text-red-100">
                             <p className="text-sm whitespace-nowrap">Завершен</p>
                         </div>
                     )
